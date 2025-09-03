@@ -1,0 +1,83 @@
+.page-container {
+    padding: 3rem 1rem;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.page-container h2 {
+    margin-bottom: 2rem;
+    font-weight: 600;
+    font-size: 2.5rem;
+    color:  #333333; 
+    text-align: center;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.table-wrapper {
+    background: #ffffff;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    border: 1px solid #e0e0e0;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+}
+
+/* This targets the text INSIDE the white table card */
+.data-table th, .data-table td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+    color: var(--dark-text-color); /* FIX: Dark text for readability on the white card */
+}
+
+.data-table th {
+    font-weight: 600;
+}
+
+.data-table tbody tr {
+    transition: background-color 0.3s ease;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+    background-color: #f1f3f5;
+}
+
+/* This is the white card for the profile details */
+.profile-details {
+    background: #ffffff; /* FIX: A solid white background for high contrast */
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+    max-width: 700px;
+    margin: 0 auto;
+    border: 1px solid #e0e0e0;
+}
+
+.profile-details h3 {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+/* This targets the text INSIDE the white profile card */
+.profile-details p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--dark-text-color);
+}
+
+.profile-details hr {
+    display: none;
+}

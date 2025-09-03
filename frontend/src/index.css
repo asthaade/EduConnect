@@ -1,0 +1,26 @@
+/* Define color palette and global styles */
+:root {
+    --primary-color: #4a90e2;
+    --primary-hover: #357ABD;
+    --dark-color: #333;
+    --light-color: #f4f4f4;
+    --white-color: #fff;
+    --gray-color: #ccc;
+    --shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    --border-radius: 8px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    color: var(--dark-color);
+    background: linear-gradient(to right top, #d4d4e8, #e7e7f6, #f9f9ff, #ffffff, #ffffff);
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    overflow: auto;
+    padding: 0 2rem;
+}
